@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexPlanet Internship | Home</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+    <nav class="navbar">
+
+    <div class="logo">
+        <h2>ApexPlanet</h2>
+    </div>
+<button id="theme-toggle" class="theme-btn">
+    🌙
+</button>
+    <div class="hamburger" id="hamburger">
+        ☰
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+</nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Build Your Future with Web Development</h1>
+
+            <p>
+                Welcome to our responsive website created using HTML5 & CSS3.
+                This project demonstrates modern web design with responsive
+                layouts, beautiful UI, and clean code.
+            </p>
+
+            <a href="services.html" class="btn">Our Services</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+                alt="Web Development">
+        </div>
+
+    </section>
+    <section class="slider-section">
+
+    <h2>Our Gallery</h2>
+
+    <div class="slider">
+
+        <button class="prev">&#10094;</button>
+
+        <img id="slider-image" src="images/gallery1.jpg" alt="Gallery">
+        
+
+        <button class="next">&#10095;</button>
+
+    </div>
+
+</section>
+
+    <!-- Features -->
+    <section class="features">
+
+        <h2>Why Choose Us?</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Modern Design</h3>
+                <p>
+                    Clean, responsive and user-friendly websites
+                    built using HTML5 & CSS3.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-mobile-screen"></i>
+                <h3>Responsive</h3>
+                <p>
+                    Optimized for mobile, tablet and desktop
+                    using Flexbox and Media Queries.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-rocket"></i>
+                <h3>Fast Performance</h3>
+                <p>
+                    Lightweight pages with organized code
+                    and smooth user experience.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery">
+
+        <h2>Image Gallery</h2>
+
+        <div class="gallery-container">
+
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Gallery">
+
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Gallery">
+
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600" alt="Gallery">
+
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600" alt="Gallery">
+
+        </div>
+
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta">
+
+        <h2>Ready to Start Your Project?</h2>
+
+        <p>
+            We create beautiful, responsive and professional websites
+            for businesses and individuals.
+        </p>
+
+        <a href="contact.html" class="btn">Contact Us</a>
+
+    </section>
+
+    <!-- Modal Button -->
+<div style="text-align:center; margin:40px 0;">
+    <button id="openModal" class="btn">Learn More</button>
+</div>
+
+<!-- Modal -->
+<div id="myModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <h2>Welcome to ApexPlanet</h2>
+
+        <p>
+            This website is developed using HTML, CSS and JavaScript
+            as part of the ApexPlanet Web Development Internship.
+        </p>
+
+        <button class="btn" id="closeModal">
+            Close
+        </button>
+
+    </div>
+
+</div> 
+
+<section class="counter-section">
+
+    <div class="counter-box">
+        <h2 class="counter" data-target="500">0</h2>
+        <p>Happy Clients</p>
+    </div>
+
+    <div class="counter-box">
+        <h2 class="counter" data-target="150">0</h2>
+        <p>Projects Completed</p>
+    </div>
+
+    <div class="counter-box">
+        <h2 class="counter" data-target="20">0</h2>
+        <p>Team Members</p>
+    </div>
+
+    <div class="counter-box">
+        <h2 class="counter" data-target="5">0</h2>
+        <p>Years Experience</p>
+    </div>
+
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>ApexPlanet Internship Project</h3>
+
+            <p>
+                Responsive Multi-Page Website using HTML & CSS.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                <a href="#"><i class="fab fa-github"></i></a>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 ApexPlanet Internship | Designed by Aditya
+        </p>
+
+    </footer>
+
+
+
+<!-- Back to Top Button -->
+<button id="topBtn" title="Go to top">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
